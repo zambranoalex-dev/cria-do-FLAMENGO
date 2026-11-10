@@ -44,18 +44,28 @@
                 alt="Logotipo conceitual de tecnologia e educação: um
                 livro aberto de onde emerge um cérebro digital brilhante,
                 cercado por ícones de Wi-Fi, circuitas e lãmpada de 
-                ideia. Cores em tons de azul e branco.
-                ">
-                <div>
-                    <h2> Meu primeiro post</h2>
-                    <p>class="artigo-autor">Por: Marcelo paludetto</p>
+                ideia. Cores em tons de azul e branco.">
+            <div>
+                <h2> Meu primeiro post</h2>
+                <p>class="artigo-autor">Por: Marcelo paludetto</p>
 
-                    <p>Boas-vindaas ao meu novo blog! Aqui Vou
-                    compartilhar dicas de programação e 
-                    curiosidades da área de tecnologia.</p>
-                    <button></button>
-                </div>
+                <p>Boas-vindaas ao meu novo blog! Aqui Vou
+                compartilhar dicas de programação e 
+                curiosidades da área de tecnologia.</p>
+                <button>🇧🇷 <span>0</span></button>
+            </div>
 
     </main>
 </body>
+<script>
+    const botao = document.querySelector("button"); 
+    botao.addEventListener("click", botaoClicado);
+
+    function botaoClicado(){
+        console.log("fui clicado");
+        let texto = botao.querySelector("span");
+        texto.textContent++;
+    }
+
+</script>
 </html>    
